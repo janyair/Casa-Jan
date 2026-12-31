@@ -1,0 +1,4 @@
+Jan Starbase, scenes for a private widget. Rocket, base, vehicles, spacecraft and space hardware: original 3D models.
+Earth by day: NASA Blue Marble (public domain). Earth by night: NASA Black Marble 2016 (public domain).
+Moon: NASA Apollo photographs and maps (public domain). Mars: NASA map (public domain). Clouds: NASA satellite composite.
+Mount Fuji: contains modified Copernicus Sentinel data; public elevation data.
